@@ -1,0 +1,6 @@
+{
+  "name": "StudySprint — Smart Study Planner",
+  "description": "A cosmic study planner that turns daily study logs into clear weekly goal progress, subject breakdowns, smart revision alerts, focus sprints, and AI coaching with Astra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
